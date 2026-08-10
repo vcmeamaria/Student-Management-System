@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <!-- Connect the CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+
+        <p>Add, search and manage students.</p>
+
+
+        <!-- Add student section -->
+        <h2>Add Student</h2>
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Student name"
+        >
+
+        <input
+            type="text"
+            id="studentCourse"
+            placeholder="Course"
+        >
+
+        <button id="addButton">
+            Add Student
+        </button>
+
+
+        <!-- Search section -->
+        <h2>Search Students</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by name"
+        >
+
+
+        <!-- Student list -->
+        <h2>Student List</h2>
+
+        <ul id="studentList"></ul>
+
+    </div>
+
+
+    <!-- Connect JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

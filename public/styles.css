@@ -1,0 +1,56 @@
+/* Whole page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    margin: 0;
+}
+
+
+/* Main content box */
+.container {
+    width: 500px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
+/* Main heading */
+h1 {
+    color: #1e5aa8;
+    text-align: center;
+}
+
+
+/* Section headings */
+h2 {
+    color: #3478c0;
+}
+
+
+/* Inputs */
+input {
+    padding: 10px;
+    margin: 5px 0;
+    width: 95%;
+}
+
+
+/* Buttons */
+button {
+    background-color: #3478c0;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+
+/* Student list */
+li {
+    background-color: #f0f7ff;
+    padding: 10px;
+    margin: 8px 0;
+}
