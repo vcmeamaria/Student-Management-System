@@ -8,7 +8,7 @@ body {
 
 /* Main content box */
 .container {
-    width: 500px;
+    width: 600px;
     margin: 50px auto;
     background-color: white;
     padding: 30px;
@@ -43,14 +43,45 @@ button {
     color: white;
     border: none;
     padding: 10px;
-    margin: 5px;
     cursor: pointer;
 }
 
 
-/* Student list */
-li {
+/* Student card */
+.student-card {
+    position: relative;
+
     background-color: #f0f7ff;
-    padding: 10px;
+
+    padding: 20px;
+    padding-bottom: 60px;
+
+    margin: 15px 0;
+
+    border-radius: 8px;
+}
+
+
+/* Student name */
+.student-card h3 {
+    color: #1e5aa8;
+    font-size: 22px;
+
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+
+/* Student details */
+.student-card p {
     margin: 8px 0;
+}
+
+
+/* Delete button */
+.delete-button {
+    position: absolute;
+
+    right: 15px;
+    bottom: 15px;
 }

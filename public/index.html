@@ -7,7 +7,6 @@
 
     <title>Student Management System</title>
 
-    <!-- Connect the CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -19,14 +18,25 @@
 
         <p>Add, search and manage students.</p>
 
-
-        <!-- Add student section -->
+        <!-- Add Student -->
         <h2>Add Student</h2>
 
         <input
             type="text"
-            id="studentName"
-            placeholder="Student name"
+            id="firstName"
+            placeholder="First name"
+        >
+
+        <input
+            type="text"
+            id="lastName"
+            placeholder="Surname"
+        >
+
+        <input
+            type="number"
+            id="studentAge"
+            placeholder="Age"
         >
 
         <input
@@ -40,7 +50,7 @@
         </button>
 
 
-        <!-- Search section -->
+        <!-- Search -->
         <h2>Search Students</h2>
 
         <input
@@ -50,15 +60,13 @@
         >
 
 
-        <!-- Student list -->
+        <!-- Student List -->
         <h2>Student List</h2>
 
-        <ul id="studentList"></ul>
+        <div id="studentList"></div>
 
     </div>
 
-
-    <!-- Connect JavaScript -->
     <script src="app.js"></script>
 
 </body>
